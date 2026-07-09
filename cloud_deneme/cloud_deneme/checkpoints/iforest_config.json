@@ -1,0 +1,4 @@
+{
+  "type": "isolation_forest",
+  "contamination": 0.05
+}

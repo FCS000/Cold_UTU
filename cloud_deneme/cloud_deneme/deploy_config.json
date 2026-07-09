@@ -1,0 +1,26 @@
+{
+  "anomaly_threshold": 0.9056,
+  "feature_cols": [
+    "temp",
+    "humidity",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "temp_lag_1",
+    "temp_lag_2",
+    "humidity_lag_1",
+    "temp_rolling_mean",
+    "temp_rolling_std",
+    "temp_margin",
+    "temp_above_8",
+    "temp_below_2",
+    "temp_hum_interact"
+  ],
+  "model_version": "v2",
+  "performance": {
+    "auc": 1.0,
+    "f1": 0.993,
+    "note": "Anomaly = temp<2\u00b0C veya temp>8\u00b0C"
+  }
+}
